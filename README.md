@@ -10,8 +10,8 @@ ISI Statistics → IIM Indore → Atlassian → operator at InvoiceCloud. I auth
 
 ## 🔨 What I'm building
 - enterprise-ai-skills ⭐  open-source Claude skills for enterprise professionals.
-- →[pmm-claude-skills] (https://github.com/bkiran19/pmm-claude-skills) — Claude skills for the product marketing manager workflow.
-- Writing about building with AI in the enterprise — agent orchestration, AI adoption, and the shift from advising to building. → → [LinkedIn](https://www.linkedin.com/in/binitkiran)
+- [pmm-claude-skills](https://github.com/bkiran19/pmm-claude-skills) — Claude skills for the product marketing manager workflow.
+- Writing about building with AI in the enterprise — agent orchestration, AI adoption, and the shift from advising to building.  → [LinkedIn](https://www.linkedin.com/in/binitkiran)
 
 
 ## 🧭 How I work
