@@ -9,17 +9,17 @@ ISI Statistics → IIM Indore → Atlassian → operator at InvoiceCloud. I auth
 
 
 ## 🔨 What I'm building
-enterprise-ai-skills ⭐  open-source Claude skills for enterprise professionals.
-pmm-claude-skills — Claude skills for the product marketing manager workflow.
-Writing about building with AI in the enterprise — agent orchestration, AI adoption, and the shift from advising to building. → LinkedIn
+- enterprise-ai-skills ⭐  open-source Claude skills for enterprise professionals.
+- pmm-claude-skills — Claude skills for the product marketing manager workflow.
+- Writing about building with AI in the enterprise — agent orchestration, AI adoption, and the shift from advising to building. → LinkedIn
 
 
 ## 🧭 How I work
-What I bring — pattern recognition across strategy, marketing, and product · energy for big, ambiguous problems · a bias toward making things tangible · I do the work, not just point at it.
+**What I bring** — pattern recognition across strategy, marketing, and product · energy for big, ambiguous problems · a bias toward making things tangible · I do the work, not just point at it.
 
-What I believe — ownership · first-principles thinking · simplicity over complexity · technology should expand what people can do.
+**What I believe** — ownership · first-principles thinking · simplicity over complexity · technology should expand what people can do.
 
 
 ## 📫 Connect
 
-LinkedIn
+[LinkedIn] (https://www.linkedin.com/in/binitkiran/)
