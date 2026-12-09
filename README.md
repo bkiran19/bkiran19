@@ -1,6 +1,6 @@
 # Hi, I'm Binit 👋 
 
-###  A statistics brain who compounds growth with experiments and AI.
+###  A statistics brain who compounds growth with positioning, experiments and AI.
 Ex-Atlassian · IIM MBA · ISI Kolkata Statistics · now building AI-native GTM in B2B SaaS
 
 Ex-Atlassian SPMM, now a product marketing leader in enterprise SaaS / AI. I take problems from strategy through to shipped  and these days I do it by building with AI.
